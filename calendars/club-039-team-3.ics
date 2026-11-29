@@ -137,17 +137,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7bea6b6d1693ffc69650b582af55937b6fcdc0f96464b4e21599fb7786e312b8@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261128T190000Z
-DTEND:20261128T220000Z
+DTSTAMP:20261129T234819Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
 SUMMARY:Heimspiel gegen DC Oiloch Schömberg
 DESCRIPTION:Begegnung: DC Destroyers e.V. 3 - DC Oiloch Schömberg\nHeimspi
- el\nLiga: B-Klasse Gruppe 3 2026-2027\nSpieltag: 8. Spieltag\nTermin: 28.1
- 1.2026 19:00 UTC\nAustragungsort: Schützenhaus SV Eisingen e.V.\, Weberst
+ el\nLiga: B-Klasse Gruppe 3 2026-2027\nSpieltag: 8. Spieltag\nTermin: 05.1
+ 2.2026 19:00 UTC\nAustragungsort: Schützenhaus SV Eisingen e.V.\, Weberst
  r. 60\, Eisingen
 LOCATION:Schützenhaus SV Eisingen e.V.\, Weberstr. 60\, Eisingen
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261129T234819Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -87,17 +87,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6a5322dc277d55d3abbde8899928b3719d73f899b371fd2b8c39a772eea3bbd7@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261128T190000Z
-DTEND:20261128T220000Z
+DTSTAMP:20261129T234819Z
+DTSTART:20261203T190000Z
+DTEND:20261203T220000Z
 SUMMARY:Heimspiel gegen DC Underground Fool´s 3
 DESCRIPTION:Begegnung: DC Enztaler Buben - DC Underground Fool´s 3\nHeimsp
- iel\nLiga: B-Klasse Gruppe 2 2026-2027\nSpieltag: 8. Spieltag\nTermin: 28.
- 11.2026 19:00 UTC\nAustragungsort: Bar U-Boot\, Langwiesenweg 51\, Bad Wil
+ iel\nLiga: B-Klasse Gruppe 2 2026-2027\nSpieltag: 8. Spieltag\nTermin: 03.
+ 12.2026 19:00 UTC\nAustragungsort: Bar U-Boot\, Langwiesenweg 51\, Bad Wil
  dbad
 LOCATION:Bar U-Boot\, Langwiesenweg 51\, Bad Wildbad
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261129T234819Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

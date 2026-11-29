@@ -168,17 +168,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9a9c9083c33d1c83ee42e93465d3ee7edb86ad6f0c4fbc4b6a251dc0816bab62@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261208T183000Z
-DTEND:20261208T213000Z
+DTSTAMP:20261129T234819Z
+DTSTART:20261209T183000Z
+DTEND:20261209T213000Z
 SUMMARY:Auswärtsspiel bei DC Destroyers e.V.
 DESCRIPTION:Begegnung: DC Destroyers e.V. - Phantom Arrows\nAuswärtsspiel\
- nLiga: B-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 08.12.2
+ nLiga: B-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 09.12.2
  026 18:30 UTC\nAustragungsort: Schützenhaus SV Eisingen e.V.\, Weberstr.
   60\, Eisingen
 LOCATION:Schützenhaus SV Eisingen e.V.\, Weberstr. 60\, Eisingen
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261129T234819Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
