@@ -152,17 +152,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5b1589519fb5fcf7a2fadd2a8e0f82997b83606777fe694f40dc5f9a0eec273d@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261210T190000Z
-DTEND:20261210T220000Z
+DTSTAMP:20261129T150552Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
 SUMMARY:Auswärtsspiel bei DC Black Scorpions 4
 DESCRIPTION:Begegnung: DC Black Scorpions 4 - DC Dart Vaders\nAuswärtsspie
- l\nLiga: C-Klasse Gruppe 5 2026-2027\nSpieltag: 9. Spieltag\nTermin: 10.12
+ l\nLiga: C-Klasse Gruppe 5 2026-2027\nSpieltag: 9. Spieltag\nTermin: 17.12
  .2026 19:00 UTC\nAustragungsort: Maddox-Club-Bar\, Stuttgarter Str. 1\, Kn
  ittlingen
 LOCATION:Maddox-Club-Bar\, Stuttgarter Str. 1\, Knittlingen
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261129T150552Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -102,33 +102,33 @@ END:VEVENT
 BEGIN:VEVENT
 UID:580ec0c919a86dcf23dec347ff06f77b46c1d4653997bb77472b18eda5940a08@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261212T190000Z
-DTEND:20261212T220000Z
+DTSTAMP:20261129T150552Z
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
 SUMMARY:Heimspiel gegen DC Black Scorpions 5
 DESCRIPTION:Begegnung: DC Enztaler Buben 3 - DC Black Scorpions 5\nHeimspie
- l\nLiga: C-Klasse Gruppe 2 2026-2027\nSpieltag: 9. Spieltag\nTermin: 12.12
+ l\nLiga: C-Klasse Gruppe 2 2026-2027\nSpieltag: 9. Spieltag\nTermin: 05.12
  .2026 19:00 UTC\nAustragungsort: Bar U-Boot\, Langwiesenweg 51\, Bad Wildb
  ad
 LOCATION:Bar U-Boot\, Langwiesenweg 51\, Bad Wildbad
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261129T150552Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:775d841645b513539e4922042ae5d059636b53dcdf5db1b8a68325558dffc08a@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270116T190000Z
-DTEND:20270116T220000Z
+DTSTAMP:20261129T150552Z
+DTSTART:20271217T190000Z
+DTEND:20271217T220000Z
 SUMMARY:Heimspiel gegen DC Underground Fools 4
 DESCRIPTION:Begegnung: DC Enztaler Buben 3 - DC Underground Fools 4\nHeimsp
- iel\nLiga: C-Klasse Gruppe 2 2026-2027\nSpieltag: 10. Spieltag\nTermin: 16
- .01.2027 19:00 UTC\nAustragungsort: Bar U-Boot\, Langwiesenweg 51\, Bad Wi
+ iel\nLiga: C-Klasse Gruppe 2 2026-2027\nSpieltag: 10. Spieltag\nTermin: 17
+ .12.2027 19:00 UTC\nAustragungsort: Bar U-Boot\, Langwiesenweg 51\, Bad Wi
  ldbad
 LOCATION:Bar U-Boot\, Langwiesenweg 51\, Bad Wildbad
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261129T150552Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
