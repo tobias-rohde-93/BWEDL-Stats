@@ -136,17 +136,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:68132ffa318eacdaf238afb5ecf09a957706a9d7002fd655e450cfa0b51c6a47@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270515T180000Z
 DTEND:20270515T210000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - TDF Enzberg 3\nAuswärtsspiel\nLiga:
   C-Klasse Gruppe 4 2026-2027\nSpieltag: 18. Spieltag\nTermin: 15.05.2027 1
- 8:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straube
- nhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 8:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (
+ Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

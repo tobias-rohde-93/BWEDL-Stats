@@ -498,17 +498,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f253a0085c5dec995fe103bba6f971c142d7327b2431aebc4f6e6c7d8231c1f0@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20260829T180000Z
 DTEND:20260829T210000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - DC Ligthning Arrows\nAuswärtsspiel\n
  Liga: C-Klasse Gruppe 4 2026-2027\nSpieltag: 1. Spieltag\nTermin: 29.08.20
- 26 18:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Str
- aubenhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 26 18:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsb
+ ad (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

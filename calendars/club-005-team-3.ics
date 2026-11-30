@@ -121,17 +121,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a0ce8dc2a1940d8fd4bed14f1c3d3493c97921ef32894bd13ec11a85cdbbaff8@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270320T190000Z
 DTEND:20270320T220000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - DC 180 Stein e.V. 3\nAuswärtsspiel\n
  Liga: C-Klasse Gruppe 4 2026-2027\nSpieltag: 14. Spieltag\nTermin: 20.03.2
- 027 19:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, St
- raubenhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 027 19:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karls
+ bad (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -232,17 +232,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7c0d66d2ebd65ab6621fa248a315983c25b66bfce81c56529b63936c6d3c6868@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - DC X-Brötzingen\nAuswärtsspiel\nLig
  a: C-Klasse Gruppe 4 2026-2027\nSpieltag: 11. Spieltag\nTermin: 30.01.2027
-  19:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Strau
- benhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+  19:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad
+  (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

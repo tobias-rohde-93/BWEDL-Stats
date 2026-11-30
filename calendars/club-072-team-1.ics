@@ -25,49 +25,49 @@ END:VEVENT
 BEGIN:VEVENT
 UID:38bd3eaa98553029fe0605111eacb3903c1639c7a98d5edb08855ff215d0f7fb@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270130T190000Z
 DTEND:20270130T220000Z
 SUMMARY:Heimspiel gegen DC X-Brötzingen
 DESCRIPTION:Begegnung: DC Hot Shotz - DC X-Brötzingen\nHeimspiel\nLiga: C-
  Klasse Gruppe 4 2026-2027\nSpieltag: 11. Spieltag\nTermin: 30.01.2027 19:0
- 0 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straubenha
- rdt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 0 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Lan
+ gensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4389545c6cbce88538a4133f21df11c9ed1b4f44baf2806cbb500984c2d4ac6c@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:Heimspiel gegen TSV Grunbach Darts 3
 DESCRIPTION:Begegnung: DC Hot Shotz - TSV Grunbach Darts 3\nHeimspiel\nLiga
  : C-Klasse Gruppe 4 2026-2027\nSpieltag: 12. Spieltag\nTermin: 13.02.2027
-  19:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Strau
- benhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+  19:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad
+  (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67d1c356c5d1742cf9325e8664dbf25e72912be8473f0efecd57caa96200060b@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270320T190000Z
 DTEND:20270320T220000Z
 SUMMARY:Heimspiel gegen DC 180 Stein e.V. 3
 DESCRIPTION:Begegnung: DC Hot Shotz - DC 180 Stein e.V. 3\nHeimspiel\nLiga:
   C-Klasse Gruppe 4 2026-2027\nSpieltag: 14. Spieltag\nTermin: 20.03.2027 1
- 9:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straube
- nhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 9:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (
+ Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -105,17 +105,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8701889afbae58ea6ab3afcde3c4f2898b156a064aa45c0ce9d7f00f3ba14b7d@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270417T180000Z
 DTEND:20270417T210000Z
 SUMMARY:Heimspiel gegen the flying Rocks 2
 DESCRIPTION:Begegnung: DC Hot Shotz - the flying Rocks 2\nHeimspiel\nLiga:
   C-Klasse Gruppe 4 2026-2027\nSpieltag: 16. Spieltag\nTermin: 17.04.2027 1
- 8:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straube
- nhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 8:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (
+ Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -169,17 +169,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b0b1cf793f6e17ca31a76588e1099e9d088e41c9bd89762d7d35a4e7795378a2@calend
  ar.bwedl.invalid
-DTSTAMP:20261025T104409Z
+DTSTAMP:20261130T181728Z
 DTSTART:20261105T190000Z
 DTEND:20261105T220000Z
 SUMMARY:Heimspiel gegen DC Destroyers e.V. 4
 DESCRIPTION:Begegnung: DC Hot Shotz - DC Destroyers e.V. 4\nHeimspiel\nLiga
  : C-Klasse Gruppe 4 2026-2027\nSpieltag: 6. Spieltag\nTermin: 05.11.2026 1
- 9:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straube
- nhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:1
-LAST-MODIFIED:20261025T104409Z
+ 9:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (
+ Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:2
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -201,17 +201,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bfe3dcb717a5c6f154b07ab6feeeb8aead9f4d3c1a3f44f1d8827fe17b4f21b3@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20260829T180000Z
 DTEND:20260829T210000Z
 SUMMARY:Heimspiel gegen DC Ligthning Arrows
 DESCRIPTION:Begegnung: DC Hot Shotz - DC Ligthning Arrows\nHeimspiel\nLiga:
   C-Klasse Gruppe 4 2026-2027\nSpieltag: 1. Spieltag\nTermin: 29.08.2026 18
- :00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Strauben
- hardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ :00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (L
+ angensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -233,32 +233,33 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d3b13af74ac155cd00b4bb86043833462b5b3c60e0de3d09052ee11a764fd1f5@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20261010T180000Z
 DTEND:20261010T210000Z
 SUMMARY:Heimspiel gegen DC Texas Team 4
 DESCRIPTION:Begegnung: DC Hot Shotz - DC Texas Team 4\nHeimspiel\nLiga: C-K
  lasse Gruppe 4 2026-2027\nSpieltag: 4. Spieltag\nTermin: 10.10.2026 18:00
-  UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhar
- dt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+  UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Lang
+ ensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d6c87d7e4de3c3d2f1091db78e2f394392fcc2b1ab7963ebd86f022abba83d7b@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270515T180000Z
 DTEND:20270515T210000Z
 SUMMARY:Heimspiel gegen TDF Enzberg 3
 DESCRIPTION:Begegnung: DC Hot Shotz - TDF Enzberg 3\nHeimspiel\nLiga: C-Kla
  sse Gruppe 4 2026-2027\nSpieltag: 18. Spieltag\nTermin: 15.05.2027 18:00 U
- TC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ TC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langen
+ steinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

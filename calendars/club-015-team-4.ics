@@ -231,17 +231,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e183ad405f6afe4ed67f9186749638b3e31148521541f0643383be800526ab88@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20261010T180000Z
 DTEND:20261010T210000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - DC Texas Team 4\nAuswärtsspiel\nLiga
  : C-Klasse Gruppe 4 2026-2027\nSpieltag: 4. Spieltag\nTermin: 10.10.2026 1
- 8:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Straube
- nhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 8:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (
+ Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

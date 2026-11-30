@@ -169,17 +169,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a32e13a2794427ba4a6e49fef4b222fce920cd255a95d618cc9fbd5304be4cba@calend
  ar.bwedl.invalid
-DTSTAMP:20261025T104409Z
+DTSTAMP:20261130T181728Z
 DTSTART:20261105T190000Z
 DTEND:20261105T220000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - DC Destroyers e.V. 4\nAuswärtsspiel\
  nLiga: C-Klasse Gruppe 4 2026-2027\nSpieltag: 6. Spieltag\nTermin: 05.11.2
- 026 19:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, St
- raubenhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:1
-LAST-MODIFIED:20261025T104409Z
+ 026 19:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karls
+ bad (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:2
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

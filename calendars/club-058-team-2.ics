@@ -185,17 +185,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b55ce9a377cefe10db23f12ac1c950bb62f1338940688610563534ee46388757@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270417T180000Z
 DTEND:20270417T210000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - the flying Rocks 2\nAuswärtsspiel\nL
  iga: C-Klasse Gruppe 4 2026-2027\nSpieltag: 16. Spieltag\nTermin: 17.04.20
- 27 18:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, Str
- aubenhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 27 18:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karlsb
+ ad (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

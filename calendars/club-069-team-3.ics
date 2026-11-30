@@ -153,17 +153,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6a75b8a2f8f9726101626d8679a197a65f8aee7bbb7ea6fff9c3fa30fdc929eb@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261130T181728Z
 DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:Auswärtsspiel bei DC Hot Shotz
 DESCRIPTION:Begegnung: DC Hot Shotz - TSV Grunbach Darts 3\nAuswärtsspiel\
  nLiga: C-Klasse Gruppe 4 2026-2027\nSpieltag: 12. Spieltag\nTermin: 13.02.
- 2027 19:00 UTC\nAustragungsort: The Dubliner Irish Pub\, Hauptstr. 105\, S
- traubenhardt
-LOCATION:The Dubliner Irish Pub\, Hauptstr. 105\, Straubenhardt
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+ 2027 19:00 UTC\nAustragungsort: Sportsbar Karlsbad\, Gotenstraße 1\, Karl
+ sbad (Langensteinbach)
+LOCATION:Sportsbar Karlsbad\, Gotenstraße 1\, Karlsbad (Langensteinbach)
+SEQUENCE:1
+LAST-MODIFIED:20261130T181728Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
