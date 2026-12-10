@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 from pipeline.files import write_json_pair
 from pipeline.diagnostics import SyncDiagnosticSession, scraper_status
 from pipeline.html_sanitizer import sanitize_table_fragment
-from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, navigate_bwedl_sync, normalize_bwedl_url
 
 DATA_FILE = "league_data.json"
 BASE_URL = BWEDL_ORIGIN
@@ -52,7 +52,7 @@ def save_data(data, output_dir=Path(".")):
 def scrape_league(page, league_url, league_name, data):
     failures = []
     print(f"Scraping {league_name}...")
-    page.goto(league_url)
+    navigate_bwedl_sync(page, league_url)
     
     # Initialize league data if not present
     if league_name not in data["leagues"]:
@@ -228,7 +228,7 @@ def run_scrape(output_dir=Path("."), artifacts_dir=Path("artifacts")):
         sync_playwright, artifacts_dir, "league_scraper", headless=True
     ) as diagnostics:
         page = diagnostics.page
-        page.goto(START_URL)
+        navigate_bwedl_sync(page, START_URL)
         
         # Find all league links
         # We look for links that start with /tabellen/

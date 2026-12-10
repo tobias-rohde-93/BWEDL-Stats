@@ -14,7 +14,7 @@ from pipeline.archive_players import (
     parse_archive_ranking_table,
 )
 from pipeline.diagnostics import AsyncDiagnosticSession, scraper_status
-from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, navigate_bwedl_async, normalize_bwedl_url
 
 BASE_URL = BWEDL_ORIGIN
 ARCHIVE_URL = f"{BASE_URL}/archiv/"
@@ -220,7 +220,7 @@ async def scrape_archive(output_dir=Path("."), artifacts_dir=Path("artifacts")):
         page = diagnostics.page
         
         # Extract Season Links
-        await page.goto(ARCHIVE_URL, wait_until="networkidle")
+        await navigate_bwedl_async(page, ARCHIVE_URL, wait_until="networkidle")
         
         # Extract All Archive Links
         season_links = await page.evaluate('''() => {
@@ -265,7 +265,7 @@ async def scrape_archive(output_dir=Path("."), artifacts_dir=Path("artifacts")):
             print(f"  Landing URL: {url}")
             
             try:
-                await page.goto(url, wait_until="networkidle")
+                await navigate_bwedl_async(page, url, wait_until="networkidle")
                 
                 # Check for "Ranglisten" sub-link if tables not immediately obvious
                 sub_link = await page.evaluate('''() => {
@@ -309,7 +309,9 @@ async def scrape_archive(output_dir=Path("."), artifacts_dir=Path("artifacts")):
                         )
                     if target_url != url:
                         print(f"  Found sub-link to Rankings: {sub_link['text']} -> {target_url}")
-                        await page.goto(target_url, wait_until="networkidle")
+                        await navigate_bwedl_async(
+                            page, target_url, wait_until="networkidle"
+                        )
 
                 # Wait for tables
                 try:

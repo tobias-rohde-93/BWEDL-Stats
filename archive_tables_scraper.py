@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 from pipeline.diagnostics import AsyncDiagnosticSession, scraper_status
-from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, navigate_bwedl_async, normalize_bwedl_url
 
 BASE_URL = BWEDL_ORIGIN
 ARCHIVE_URL = f"{BASE_URL}/archiv/"
@@ -202,7 +202,9 @@ async def scrape_archive_tables(output_dir=Path("."), artifacts_dir=Path("artifa
         page = diagnostics.page
         
         # Go to Archive Overview
-        await page.goto(ARCHIVE_URL, wait_until="networkidle", timeout=60000)
+        await navigate_bwedl_async(
+            page, ARCHIVE_URL, wait_until="networkidle", timeout=60000
+        )
 
         # Extract Season Links
         season_links = await page.evaluate('''() => {
@@ -256,7 +258,9 @@ async def scrape_archive_tables(output_dir=Path("."), artifacts_dir=Path("artifa
             print(f"Scraping Season: {season_name} ({url})")
             
             try:
-                await page.goto(url, wait_until="networkidle", timeout=30000)
+                await navigate_bwedl_async(
+                    page, url, wait_until="networkidle", timeout=30000
+                )
 
                 # --- SUB-LINK LOGIC START ---
                 # Retrieve ALL potential sub-links (Ranglisten, Tabellen, Klassen, Pokal, Meisterschaften)
@@ -309,7 +313,12 @@ async def scrape_archive_tables(output_dir=Path("."), artifacts_dir=Path("artifa
                 for target_url in urls_to_scrape:
                     if target_url != url:
                          try:
-                             await page.goto(target_url, wait_until="networkidle", timeout=20000)
+                             await navigate_bwedl_async(
+                                 page,
+                                 target_url,
+                                 wait_until="networkidle",
+                                 timeout=20000,
+                             )
                          except Exception as error:
                              failures.append(error)
                              continue

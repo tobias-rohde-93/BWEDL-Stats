@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 from pipeline.files import write_json_pair
 from pipeline.diagnostics import SyncDiagnosticSession, scraper_status
 from pipeline.html_sanitizer import sanitize_table_fragment
-from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, navigate_bwedl_sync, normalize_bwedl_url
 from pipeline.validation import REQUIRED_RANKING_CATEGORIES
 
 DATA_FILE_JSON = "ranking_data.json"
@@ -50,7 +50,7 @@ def run_scrape(output_dir=Path("."), artifacts_dir=Path("artifacts")):
         sync_playwright, artifacts_dir, "ranking_scraper", headless=True
     ) as diagnostics:
         page = diagnostics.page
-        page.goto(START_URL)
+        navigate_bwedl_sync(page, START_URL)
         
         # 1. Find ranking links
         # Use broader selector (like league scraper) to avoid missing them if layout differs
@@ -84,7 +84,7 @@ def run_scrape(output_dir=Path("."), artifacts_dir=Path("artifacts")):
             print(f"Scraping {rank['name']}...")
             data["rankings"][rank["name"]] = ""
             try:
-                page.goto(rank['url'])
+                navigate_bwedl_sync(page, rank['url'])
                 
                 # Wait for table
                 # Check if table exists

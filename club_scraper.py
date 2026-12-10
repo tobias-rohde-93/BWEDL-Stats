@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 
 from pipeline.files import write_json_pair
 from pipeline.diagnostics import SyncDiagnosticSession, scraper_status
-from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, navigate_bwedl_sync, normalize_bwedl_url
 
 DATA_FILE_JSON = "club_data.json"
 DATA_FILE_JS = "club_data.js"
@@ -43,7 +43,7 @@ def save_data(data, output_dir=Path(".")):
 def scrape_club_details(page, url):
     print(f"  Scraping details from {url}...")
     try:
-        page.goto(url)
+        navigate_bwedl_sync(page, url)
         # Extract everything we can find.
         # Since the data is in plain text nodes without specific tags, we get the full text
         # and parse it line by line or by keywords.
@@ -205,7 +205,7 @@ def run_scrape(output_dir=Path("."), artifacts_dir=Path("artifacts")):
         sync_playwright, artifacts_dir, "club_scraper", headless=True
     ) as diagnostics:
         page = diagnostics.page
-        page.goto(START_URL)
+        navigate_bwedl_sync(page, START_URL)
         
         # Find all club links
         # Strategy:

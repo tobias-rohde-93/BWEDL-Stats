@@ -14,6 +14,28 @@ def _normalize(href: str, path_prefix: str):
     return urls.normalize_bwedl_url(href, path_prefix)
 
 
+class _SyncTlsFallbackPage:
+    def __init__(self) -> None:
+        self.goto_calls = []
+
+    def goto(self, url: str, **kwargs):
+        self.goto_calls.append((url, kwargs))
+        if len(self.goto_calls) == 1:
+            raise RuntimeError("Page.goto: net::ERR_SSL_PROTOCOL_ERROR")
+        return "response"
+
+
+class _AsyncTlsFallbackPage:
+    def __init__(self) -> None:
+        self.goto_calls = []
+
+    async def goto(self, url: str, **kwargs):
+        self.goto_calls.append((url, kwargs))
+        if len(self.goto_calls) == 1:
+            raise RuntimeError("Page.goto: net::ERR_SSL_PROTOCOL_ERROR")
+        return "response"
+
+
 @pytest.mark.parametrize(
     ("case", "href", "path_prefix", "expected"),
     [
@@ -74,6 +96,61 @@ def test_normalize_bwedl_url_accepts_each_scraper_path(
 )
 def test_normalize_bwedl_url_rejects_unsafe_navigation(href: str) -> None:
     assert _normalize(href, "/tabellen/") is None
+
+
+def test_sync_navigation_falls_back_to_www_for_tls_protocol_error() -> None:
+    urls = importlib.import_module("pipeline.urls")
+    page = _SyncTlsFallbackPage()
+
+    response = urls.navigate_bwedl_sync(
+        page,
+        "https://bwedl.de/tabellen/",
+        wait_until="load",
+    )
+
+    assert response == "response"
+    assert page.goto_calls == [
+        ("https://bwedl.de/tabellen/", {"wait_until": "load"}),
+        ("https://www.bwedl.de/tabellen/", {"wait_until": "load"}),
+    ]
+
+
+def test_async_navigation_falls_back_to_www_for_tls_protocol_error() -> None:
+    urls = importlib.import_module("pipeline.urls")
+    page = _AsyncTlsFallbackPage()
+
+    navigation = urls.navigate_bwedl_async(
+        page,
+        "https://bwedl.de/archiv/",
+        wait_until="networkidle",
+    )
+    with pytest.raises(StopIteration) as completed:
+        navigation.send(None)
+    response = completed.value.value
+
+    assert response == "response"
+    assert page.goto_calls == [
+        ("https://bwedl.de/archiv/", {"wait_until": "networkidle"}),
+        ("https://www.bwedl.de/archiv/", {"wait_until": "networkidle"}),
+    ]
+
+
+def test_navigation_does_not_retry_non_tls_failures() -> None:
+    urls = importlib.import_module("pipeline.urls")
+
+    class Page:
+        def __init__(self) -> None:
+            self.goto_calls = []
+
+        def goto(self, url: str, **kwargs):
+            self.goto_calls.append((url, kwargs))
+            raise RuntimeError("Page.goto: net::ERR_NAME_NOT_RESOLVED")
+
+    page = Page()
+    with pytest.raises(RuntimeError, match="ERR_NAME_NOT_RESOLVED"):
+        urls.navigate_bwedl_sync(page, "https://bwedl.de/tabellen/")
+
+    assert page.goto_calls == [("https://bwedl.de/tabellen/", {})]
 
 
 @pytest.mark.parametrize(
