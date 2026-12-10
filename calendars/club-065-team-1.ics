@@ -333,17 +333,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b0e2af06d2f056bcaf514d1e90c8d557f0ae273ea5179a16e594d82d696ca7ea@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261202T190000Z
-DTEND:20261202T220000Z
+DTSTAMP:20261210T122917Z
+DTSTART:20261204T190000Z
+DTEND:20261204T220000Z
 SUMMARY:Auswärtsspiel bei DC Underground Fools 2
 DESCRIPTION:Begegnung: DC Underground Fools 2 - Los Muertos\nAuswärtsspiel
- \nLiga: Mix C-Klasse 2026-2027\nSpieltag: 8. Spieltag\nTermin: 02.12.2026
+ \nLiga: Mix C-Klasse 2026-2027\nSpieltag: 8. Spieltag\nTermin: 04.12.2026
   19:00 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Weiherstraße
   30\, Pforzheim
 LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

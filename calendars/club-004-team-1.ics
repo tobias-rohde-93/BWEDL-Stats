@@ -120,17 +120,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4afed6d27f23565338ba8817f86ff220e452f73ec0f1f9207ea9be93fb26725b@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261210T122917Z
 DTSTART:20261204T190000Z
 DTEND:20261204T220000Z
-SUMMARY:Auswärtsspiel bei Dartfreunde Eichenherz
-DESCRIPTION:Begegnung: Dartfreunde Eichenherz - DC Underground Fools\nAusw
- ärtsspiel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 8. Spieltag\nTermin: 0
- 4.12.2026 19:00 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr.
-  42\, Pforzheim
-LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Heimspiel gegen Dartfreunde Eichenherz
+DESCRIPTION:Begegnung: DC Underground Fools - Dartfreunde Eichenherz\nHeims
+ piel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 8. Spieltag\nTermin: 04.12.2
+ 026 19:00 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Weiherstra
+ ße 30\, Pforzheim
+LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -248,17 +248,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8d4f977bb3113036602bb627c5aa47ba862a4eb703587d01c21871a43adffdf0@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270421T180000Z
-DTEND:20270421T210000Z
-SUMMARY:Heimspiel gegen Dartfreunde Eichenherz
-DESCRIPTION:Begegnung: DC Underground Fools - Dartfreunde Eichenherz\nHeims
- piel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 17. Spieltag\nTermin: 21.04.
- 2027 18:00 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Weiherstra
- ße 30\, Pforzheim
-LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+DTSTAMP:20261210T122917Z
+DTSTART:20270423T180000Z
+DTEND:20270423T210000Z
+SUMMARY:Auswärtsspiel bei Dartfreunde Eichenherz
+DESCRIPTION:Begegnung: Dartfreunde Eichenherz - DC Underground Fools\nAusw
+ ärtsspiel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 17. Spieltag\nTermin:
+  23.04.2027 18:00 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr
+ . 42\, Pforzheim
+LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

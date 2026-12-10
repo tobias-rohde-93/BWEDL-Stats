@@ -57,16 +57,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2f1e169adde22d73affedf79dd3c6fd5fa6faf79dc4bb78951a4ee37653591c3@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261210T122917Z
 DTSTART:20261216T190000Z
 DTEND:20261216T220000Z
-SUMMARY:Auswärtsspiel bei DC Texas Team
-DESCRIPTION:Begegnung: DC Texas Team - DC Crazy Flights\nAuswärtsspiel\nLi
- ga: Mix B-Klasse 2026-2027\nSpieltag: 9. Spieltag\nTermin: 16.12.2026 19:0
- 0 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Heimspiel gegen DC Texas Team
+DESCRIPTION:Begegnung: DC Crazy Flights - DC Texas Team\nHeimspiel\nLiga: M
+ ix B-Klasse 2026-2027\nSpieltag: 9. Spieltag\nTermin: 16.12.2026 19:00 UTC
+ \nAustragungsort: VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\, Höf
+ en
+LOCATION:VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\, Höfen
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -246,17 +247,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:769299873a8422270f50a7041493e5132ba3afec17f6d978c7aa4612cd37bce6@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270507T173000Z
-DTEND:20270507T203000Z
-SUMMARY:Heimspiel gegen DC Texas Team
-DESCRIPTION:Begegnung: DC Crazy Flights - DC Texas Team\nHeimspiel\nLiga: M
- ix B-Klasse 2026-2027\nSpieltag: 18. Spieltag\nTermin: 07.05.2027 17:30 UT
- C\nAustragungsort: VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\, Hö
- fen
-LOCATION:VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\, Höfen
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+DTSTAMP:20261210T122917Z
+DTSTART:20270505T173000Z
+DTEND:20270505T203000Z
+SUMMARY:Auswärtsspiel bei DC Texas Team
+DESCRIPTION:Begegnung: DC Texas Team - DC Crazy Flights\nAuswärtsspiel\nLi
+ ga: Mix B-Klasse 2026-2027\nSpieltag: 18. Spieltag\nTermin: 05.05.2027 17:
+ 30 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzhei
+ m
+LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

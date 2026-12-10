@@ -148,17 +148,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3f250ab93e5ebc42e60941f9f42e207a70b72ad00e60c40f7de46c1a53165d14@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270507T173000Z
-DTEND:20270507T203000Z
-SUMMARY:Auswärtsspiel bei DC Crazy Flights
-DESCRIPTION:Begegnung: DC Crazy Flights - DC Texas Team\nAuswärtsspiel\nLi
- ga: Mix B-Klasse 2026-2027\nSpieltag: 18. Spieltag\nTermin: 07.05.2027 17:
- 30 UTC\nAustragungsort: VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\
- , Höfen
-LOCATION:VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\, Höfen
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+DTSTAMP:20261210T122917Z
+DTSTART:20270505T173000Z
+DTEND:20270505T203000Z
+SUMMARY:Heimspiel gegen DC Crazy Flights
+DESCRIPTION:Begegnung: DC Texas Team - DC Crazy Flights\nHeimspiel\nLiga: M
+ ix B-Klasse 2026-2027\nSpieltag: 18. Spieltag\nTermin: 05.05.2027 17:30 UT
+ C\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -254,16 +253,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9a2ddf9870545967f9e80a2c93c6238e375ef141f335c817caba2747efc4eb97@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261123T190000Z
-DTEND:20261123T220000Z
+DTSTAMP:20261210T122917Z
+DTSTART:20261203T190000Z
+DTEND:20261203T220000Z
 SUMMARY:Auswärtsspiel bei the Metal Darts 2
 DESCRIPTION:Begegnung: the Metal Darts 2 - DC Texas Team\nAuswärtsspiel\nL
- iga: Bezirksliga 2026-2027\nSpieltag: 8. Spieltag\nTermin: 23.11.2026 19:0
+ iga: Bezirksliga 2026-2027\nSpieltag: 8. Spieltag\nTermin: 03.12.2026 19:0
  0 UTC\nAustragungsort: Eurobar Eventhaus\, Pflügerstraße 37\, Pforzheim
 LOCATION:Eurobar Eventhaus\, Pflügerstraße 37\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -375,16 +374,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc271cb17decd745499d97a716e4dc12eae0475564c518f9ec5400eccfa70ff5@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261210T122917Z
 DTSTART:20261216T190000Z
 DTEND:20261216T220000Z
-SUMMARY:Heimspiel gegen DC Crazy Flights
-DESCRIPTION:Begegnung: DC Texas Team - DC Crazy Flights\nHeimspiel\nLiga: M
- ix B-Klasse 2026-2027\nSpieltag: 9. Spieltag\nTermin: 16.12.2026 19:00 UTC
- \nAustragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Auswärtsspiel bei DC Crazy Flights
+DESCRIPTION:Begegnung: DC Crazy Flights - DC Texas Team\nAuswärtsspiel\nLi
+ ga: Mix B-Klasse 2026-2027\nSpieltag: 9. Spieltag\nTermin: 16.12.2026 19:0
+ 0 UTC\nAustragungsort: VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\,
+  Höfen
+LOCATION:VH DC Crazy Flights (VFL Höfen)\, Simonswiesen 2\, Höfen
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

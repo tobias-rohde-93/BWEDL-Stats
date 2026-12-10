@@ -375,17 +375,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:90082dc82cbfa960e1b81a76431a903445378861c59c37bef4a5c110cc58194f@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270421T180000Z
-DTEND:20270421T210000Z
-SUMMARY:Auswärtsspiel bei DC Underground Fools
-DESCRIPTION:Begegnung: DC Underground Fools - Dartfreunde Eichenherz\nAusw
- ärtsspiel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 17. Spieltag\nTermin:
-  21.04.2027 18:00 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Wei
- herstraße 30\, Pforzheim
-LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+DTSTAMP:20261210T122917Z
+DTSTART:20270423T180000Z
+DTEND:20270423T210000Z
+SUMMARY:Heimspiel gegen DC Underground Fools
+DESCRIPTION:Begegnung: Dartfreunde Eichenherz - DC Underground Fools\nHeims
+ piel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 17. Spieltag\nTermin: 23.04.
+ 2027 18:00 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\,
+  Pforzheim
+LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -532,17 +532,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e7314f30d569ff82eb28075123868ef37c60709e82e0007ff3924107a77ebd8d@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261210T122917Z
 DTSTART:20261204T190000Z
 DTEND:20261204T220000Z
-SUMMARY:Heimspiel gegen DC Underground Fools
-DESCRIPTION:Begegnung: Dartfreunde Eichenherz - DC Underground Fools\nHeims
- piel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 8. Spieltag\nTermin: 04.12.2
- 026 19:00 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, P
- forzheim
-LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Auswärtsspiel bei DC Underground Fools
+DESCRIPTION:Begegnung: DC Underground Fools - Dartfreunde Eichenherz\nAusw
+ ärtsspiel\nLiga: Mix B-Klasse 2026-2027\nSpieltag: 8. Spieltag\nTermin: 0
+ 4.12.2026 19:00 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Weihe
+ rstraße 30\, Pforzheim
+LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

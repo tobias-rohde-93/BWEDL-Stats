@@ -264,17 +264,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f84ed23719ba9fcecf76dbfda393b5b23d3854a2a24d38f5c5eddb07c08c12e7@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261211T190000Z
-DTEND:20261211T220000Z
+DTSTAMP:20261210T122917Z
+DTSTART:20261215T190000Z
+DTEND:20261215T220000Z
 SUMMARY:Auswärtsspiel bei DC Black Scorpions 3
 DESCRIPTION:Begegnung: DC Black Scorpions 3 - the Metal Darts 3\nAuswärtss
- piel\nLiga: A-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 11
+ piel\nLiga: A-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 15
  .12.2026 19:00 UTC\nAustragungsort: Maddox-Club-Bar\, Stuttgarter Str. 1\,
   Knittlingen
 LOCATION:Maddox-Club-Bar\, Stuttgarter Str. 1\, Knittlingen
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261210T122917Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
