@@ -550,17 +550,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d0b87d1d89fdacbd38aaf624d42c5a52ab79ed2a20de93b0eaeaaa01a3ca67df@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261210T183000Z
-DTEND:20261210T213000Z
+DTSTAMP:20261210T220143Z
+DTSTART:20261217T183000Z
+DTEND:20261217T213000Z
 SUMMARY:Heimspiel gegen DC Broken Darts
 DESCRIPTION:Begegnung: DC Irish 26 e.V. 2 - DC Broken Darts\nHeimspiel\nLig
- a: A-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 10.12.2026
+ a: A-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 17.12.2026
   18:30 UTC\nAustragungsort: Schützenhaus Königsbach\, Allmendäckerle 1\
  , Königsbach
 LOCATION:Schützenhaus Königsbach\, Allmendäckerle 1\, Königsbach
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261210T220143Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

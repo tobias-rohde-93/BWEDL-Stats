@@ -184,17 +184,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:664a4e4bd25bc39f60c5c5a27f2201edf82a9885252fc16ed6379e286ce5d135@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261210T220143Z
 DTSTART:20261210T190000Z
 DTEND:20261210T220000Z
-SUMMARY:Auswärtsspiel bei DC Texas Team 3
-DESCRIPTION:Begegnung: DC Texas Team 3 - DC Underground Fool's e.V\nAuswär
- tsspiel\nLiga: A-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin:
-  10.12.2026 19:00 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenstr
- . 42\, Pforzheim
-LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Heimspiel gegen DC Texas Team 3
+DESCRIPTION:Begegnung: DC Underground Fool's e.V - DC Texas Team 3\nHeimspi
+ el\nLiga: A-Klasse Gruppe 1 2026-2027\nSpieltag: 9. Spieltag\nTermin: 10.1
+ 2.2026 19:00 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Weiherst
+ raße 30\, Pforzheim
+LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T220143Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -296,17 +296,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9db0a5a97c19dc53b485962b56c399e987f98574c965f1394cc633949db14ee2@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270512T173000Z
-DTEND:20270512T203000Z
-SUMMARY:Heimspiel gegen DC Texas Team 3
-DESCRIPTION:Begegnung: DC Underground Fool's e.V - DC Texas Team 3\nHeimspi
- el\nLiga: A-Klasse Gruppe 1 2026-2027\nSpieltag: 18. Spieltag\nTermin: 12.
- 05.2027 17:30 UTC\nAustragungsort: VH DC Underground Fool's e.V.\, Weihers
- traße 30\, Pforzheim
-LOCATION:VH DC Underground Fool's e.V.\, Weiherstraße 30\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+DTSTAMP:20261210T220143Z
+DTSTART:20270513T180000Z
+DTEND:20270513T210000Z
+SUMMARY:Auswärtsspiel bei DC Texas Team 3
+DESCRIPTION:Begegnung: DC Texas Team 3 - DC Underground Fool's e.V\nAuswär
+ tsspiel\nLiga: A-Klasse Gruppe 1 2026-2027\nSpieltag: 18. Spieltag\nTermin
+ : 13.05.2027 18:00 UTC\nAustragungsort: Blumenheckstüble\, Hohenstaufenst
+ r. 42\, Pforzheim
+LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261210T220143Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
