@@ -93,7 +93,8 @@ EXPECTED_MATCHDAYS = 18
 MIN_CLUB_RATIO = 0.80
 MIN_STANDINGS_COLUMNS = 9
 _UNKNOWN_MATCHDAY_DATE_RE = re.compile(
-    r"^\s*\?\?\.\s+\?\?\.\s*(?:0?[1-9]|1[0-2])\.\s*\d{4}\b"
+    r"^\s*(?:\?\?\.\s+\?\?\.|(?:Mo|Di|Mi|Do|Fr|Sa|So)\.\s+XX\.)\s*"
+    r"(?:0?[1-9]|1[0-2])\.\s*\d{4}\b"
 )
 OPTIONAL_CLUB_FIELDS = (
     "venue",

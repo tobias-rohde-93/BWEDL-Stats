@@ -6,9 +6,9 @@ import json
 import re
 from pathlib import Path
 from pipeline.diagnostics import AsyncDiagnosticSession, scraper_status
-from pipeline.urls import normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
 
-BASE_URL = "https://www.bwedl.de"
+BASE_URL = BWEDL_ORIGIN
 ARCHIVE_URL = f"{BASE_URL}/archiv/"
 
 # Explicit Ligapokal archive URLs to ensure we capture all cup data

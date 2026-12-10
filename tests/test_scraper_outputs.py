@@ -978,9 +978,9 @@ def test_archive_scraper_visits_every_unique_canonical_season_newest_first(
     assert status == 0
     visited_seasons = [url for url in page.goto_urls if url != archive_scraper.ARCHIVE_URL]
     assert visited_seasons == [
-        "https://www.bwedl.de/archiv/2025-2026/",
-        "https://www.bwedl.de/archiv/2020-2022/",
-        "https://www.bwedl.de/archiv/2018-2019/",
+        "https://bwedl.de/archiv/2025-2026/",
+        "https://bwedl.de/archiv/2020-2022/",
+        "https://bwedl.de/archiv/2018-2019/",
     ]
     payload = json.loads(
         (output_dir / "archive_data.js").read_text(encoding="utf-8")
@@ -1026,7 +1026,7 @@ def test_archive_scraper_rejects_any_incomplete_requested_season(
         if line.startswith("SCRAPER_FAILURE ")
     )
     assert "2024/2025" in failure
-    assert "https://www.bwedl.de/archiv/2024-2025/" in failure
+    assert "https://bwedl.de/archiv/2024-2025/" in failure
 
 
 def test_archive_scraper_rejects_empty_table_within_populated_season(
@@ -1058,7 +1058,7 @@ def test_archive_scraper_rejects_empty_table_within_populated_season(
         if line.startswith("SCRAPER_FAILURE ")
     )
     assert "2025/2026" in failure
-    assert "https://www.bwedl.de/archiv/2025-2026/" in failure
+    assert "https://bwedl.de/archiv/2025-2026/" in failure
     assert "table 1" in failure
     assert "B-Klasse" in failure
     assert "no recognized ranking records" in failure
@@ -1175,17 +1175,17 @@ def test_archive_scraper_unknown_affiliation_token_has_full_context(
     [
         {
             "found": True,
-            "href": "https://www.bwedl.de/archiv/2024-2025/ranglisten/",
+            "href": "https://bwedl.de/archiv/2024-2025/ranglisten/",
             "text": "Ranglisten 2024/25",
         },
         {
             "found": True,
-            "href": "https://www.bwedl.de/archiv/2025-2026/ranglisten/",
+            "href": "https://bwedl.de/archiv/2025-2026/ranglisten/",
             "text": "Ranglisten 2024/25",
         },
         {
             "found": True,
-            "href": "https://www.bwedl.de/archiv/2025-2026/ranglisten/",
+            "href": "https://bwedl.de/archiv/2025-2026/ranglisten/",
             "text": "Ranglisten 2025/2027",
         },
     ],
@@ -1299,7 +1299,7 @@ def test_archive_scraper_reports_parser_context_for_structural_failure(
         if line.startswith("SCRAPER_FAILURE ")
     )
     assert "2025/2026" in failure
-    assert "https://www.bwedl.de/archiv/2025-2026/" in failure
+    assert "https://bwedl.de/archiv/2025-2026/" in failure
     assert "table 0" in failure
     assert "round total" in failure
 
@@ -1341,7 +1341,7 @@ def test_archive_scraper_rejects_exact_segment_collision_with_diagnostics(
     failure = failure_lines[0]
     assert "archive segment identity collision" in failure
     assert "season 2025/2026" in failure
-    assert "https://www.bwedl.de/archiv/2025-2026/" in failure
+    assert "https://bwedl.de/archiv/2025-2026/" in failure
     assert "table 0" in failure
     assert "league A-Klasse" in failure
     assert "row 1" in failure

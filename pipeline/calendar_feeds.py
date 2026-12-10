@@ -33,7 +33,8 @@ _DATE_PREFIX_RE = re.compile(
     r"(?P<teams>.+?)\s*$"
 )
 _UNKNOWN_DAY_PREFIX_RE = re.compile(
-    r"^\?\?\.\s+\?\?\.\s*(?P<month>0?[1-9]|1[0-2])\."
+    r"^(?:\?\?\.\s+\?\?\.|(?:Mo|Di|Mi|Do|Fr|Sa|So)\.\s+XX\.)\s*"
+    r"(?P<month>0?[1-9]|1[0-2])\."
     r"(?P<year>\d{4})(?:\s+(?P<hour>\d{1,2}):(?P<minute>\d{2}))?\s+"
     r"(?P<teams>.+?)\s*$"
 )

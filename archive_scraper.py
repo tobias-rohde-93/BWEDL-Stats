@@ -14,9 +14,9 @@ from pipeline.archive_players import (
     parse_archive_ranking_table,
 )
 from pipeline.diagnostics import AsyncDiagnosticSession, scraper_status
-from pipeline.urls import normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
 
-BASE_URL = "https://www.bwedl.de"
+BASE_URL = BWEDL_ORIGIN
 ARCHIVE_URL = f"{BASE_URL}/archiv/"
 ARCHIVE_SEASON_PATTERN = re.compile(
     r"(?<!\d)(\d{4}|\d{2})\s*[/\-]\s*(\d{4}|\d{2})(?!\d)"

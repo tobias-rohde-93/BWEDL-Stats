@@ -712,7 +712,25 @@ def test_matchday_values_allow_bwedl_unknown_day_placeholder() -> None:
     assert validation.validate_leagues(candidate, {}).decision is Decision.PUBLISH
 
 
-@pytest.mark.parametrize("value", [17, ["Mo. 24. 8.2026"], "no date here"])
+def test_matchday_values_allow_bwedl_xx_day_placeholder() -> None:
+    candidate = league_candidate()
+    candidate["leagues"]["Bezirksliga 2026-2027"]["match_days"][
+        "1. Spieltag"
+    ] = "Fr. XX.12.2026 20:00 DC Reloaded - the Metal Darts ---"
+
+    assert validation.validate_leagues(candidate, {}).decision is Decision.PUBLISH
+
+
+@pytest.mark.parametrize(
+    "value",
+    [
+        17,
+        ["Mo. 24. 8.2026"],
+        "no date here",
+        "Foo. XX.12.2026 20:00 DC Reloaded - the Metal Darts ---",
+        "Fr. XX.13.2026 20:00 DC Reloaded - the Metal Darts ---",
+    ],
+)
 def test_matchday_values_require_strings_with_supported_dates(value: Any) -> None:
     candidate = league_candidate()
     candidate["leagues"]["Bezirksliga 2026-2027"]["match_days"][

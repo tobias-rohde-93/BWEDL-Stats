@@ -8,11 +8,11 @@ from playwright.sync_api import sync_playwright
 from pipeline.files import write_json_pair
 from pipeline.diagnostics import SyncDiagnosticSession, scraper_status
 from pipeline.html_sanitizer import sanitize_table_fragment
-from pipeline.urls import normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
 
 DATA_FILE = "league_data.json"
-BASE_URL = "https://bwedl.de"
-START_URL = "https://bwedl.de/tabellen/"
+BASE_URL = BWEDL_ORIGIN
+START_URL = f"{BASE_URL}/tabellen/"
 
 def parse_args(argv=None) -> argparse.Namespace:
     parser = argparse.ArgumentParser()
@@ -243,7 +243,7 @@ def run_scrape(output_dir=Path("."), artifacts_dir=Path("artifacts")):
             href = link.get_attribute("href")
             text = link.inner_text().strip()
             full_url = normalize_bwedl_url(href, "/tabellen/")
-            if full_url and full_url != "https://www.bwedl.de/tabellen/" and text:
+            if full_url and full_url != START_URL and text:
                 if not any(l['url'] == full_url for l in league_links):
                     league_links.append({'url': full_url, 'name': text})
         

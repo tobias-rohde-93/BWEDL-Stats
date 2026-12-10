@@ -3,7 +3,8 @@ from __future__ import annotations
 from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 
 
-BWEDL_ORIGIN = "https://www.bwedl.de"
+BWEDL_ORIGIN = "https://bwedl.de"
+BWEDL_HOSTNAMES = frozenset({"bwedl.de", "www.bwedl.de"})
 ALLOWED_PATH_PREFIXES = frozenset(
     {"/tabellen/", "/ranglisten/", "/vereine/", "/archiv/"}
 )
@@ -34,7 +35,7 @@ def normalize_bwedl_url(href: str, path_prefix: str) -> str | None:
     decoded_path = unquote(candidate.path)
     if (
         candidate.scheme != "https"
-        or candidate.hostname != "www.bwedl.de"
+        or candidate.hostname not in BWEDL_HOSTNAMES
         or port not in (None, 443)
         or candidate.username is not None
         or candidate.password is not None
@@ -44,4 +45,4 @@ def normalize_bwedl_url(href: str, path_prefix: str) -> str | None:
     ):
         return None
 
-    return urlunsplit(("https", "www.bwedl.de", candidate.path, "", ""))
+    return urlunsplit(("https", "bwedl.de", candidate.path, "", ""))

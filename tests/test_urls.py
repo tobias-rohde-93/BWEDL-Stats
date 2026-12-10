@@ -19,33 +19,33 @@ def _normalize(href: str, path_prefix: str):
     [
         (
             "league",
-            "/tabellen/bezirksliga/?token=secret#round",
+            "https://bwedl.de/tabellen/bezirksliga/?token=secret#round",
             "/tabellen/",
-            "https://www.bwedl.de/tabellen/bezirksliga/",
+            "https://bwedl.de/tabellen/bezirksliga/",
         ),
         (
             "ranking",
             "https://www.bwedl.de:443/ranglisten/a-klasse/",
             "/ranglisten/",
-            "https://www.bwedl.de/ranglisten/a-klasse/",
+            "https://bwedl.de/ranglisten/a-klasse/",
         ),
         (
             "club",
             "vereine/example/",
             "/vereine/",
-            "https://www.bwedl.de/vereine/example/",
+            "https://bwedl.de/vereine/example/",
         ),
         (
             "archive-season",
             "/archiv/2025-2026/",
             "/archiv/",
-            "https://www.bwedl.de/archiv/2025-2026/",
+            "https://bwedl.de/archiv/2025-2026/",
         ),
         (
             "archive-sub-link",
-            "https://www.bwedl.de/archiv/2025-2026/ranglisten/",
+            "https://bwedl.de/archiv/2025-2026/ranglisten/",
             "/archiv/",
-            "https://www.bwedl.de/archiv/2025-2026/ranglisten/",
+            "https://bwedl.de/archiv/2025-2026/ranglisten/",
         ),
     ],
     ids=lambda value: value if isinstance(value, str) and value in {

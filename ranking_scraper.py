@@ -8,13 +8,13 @@ from playwright.sync_api import sync_playwright
 from pipeline.files import write_json_pair
 from pipeline.diagnostics import SyncDiagnosticSession, scraper_status
 from pipeline.html_sanitizer import sanitize_table_fragment
-from pipeline.urls import normalize_bwedl_url
+from pipeline.urls import BWEDL_ORIGIN, normalize_bwedl_url
 from pipeline.validation import REQUIRED_RANKING_CATEGORIES
 
 DATA_FILE_JSON = "ranking_data.json"
 DATA_FILE_JS = "ranking_data.js"
-START_URL = "https://www.bwedl.de/ranglisten/"
-BASE_URL = "https://www.bwedl.de"
+BASE_URL = BWEDL_ORIGIN
+START_URL = f"{BASE_URL}/ranglisten/"
 
 def parse_args(argv=None) -> argparse.Namespace:
     parser = argparse.ArgumentParser()
@@ -69,7 +69,7 @@ def run_scrape(output_dir=Path("."), artifacts_dir=Path("artifacts")):
             full_url = normalize_bwedl_url(href, "/ranglisten/")
             if (
                 full_url
-                and full_url != "https://www.bwedl.de/ranglisten/"
+                and full_url != START_URL
                 and "archiv" not in full_url.casefold()
                 and text
             ):
