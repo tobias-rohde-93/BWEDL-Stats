@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T20:52:06.110983Z",
+  "generated_at": "2026-12-17T04:32:29.983608Z",
   "domains": {
     "leagues": {
       "season": "2026/27",
       "state": "current",
-      "updated_at": "2026-12-16T20:52:06.110983Z"
+      "updated_at": "2026-12-17T04:32:29.983608Z"
     },
     "rankings": {
       "season": "2026/27",
       "state": "current",
-      "updated_at": "2026-12-16T20:52:06.110983Z"
+      "updated_at": "2026-12-17T04:32:29.983608Z"
     },
     "clubs": {
       "season": "current",
       "state": "current",
-      "updated_at": "2026-12-16T20:52:06.110983Z"
+      "updated_at": "2026-12-17T04:32:29.983608Z"
     },
     "archives": {
       "season": "historical",
