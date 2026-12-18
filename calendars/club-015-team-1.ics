@@ -208,31 +208,31 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8d6eae2a8dce84eb5ea7a5f134aca5bb887566908ad1495c6567b964ebf39627@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261218T172723Z
 DTSTART:20270512T180000Z
 DTEND:20270512T210000Z
-SUMMARY:Auswärtsspiel bei DC Lachs 14
-DESCRIPTION:Begegnung: DC Lachs 14 - DC Texas Team\nAuswärtsspiel\nLiga: B
- ezirksliga 2026-2027\nSpieltag: 18. Spieltag\nTermin: 12.05.2027 18:00 UTC
- \nAustragungsort: Bistro U-Boot\, Langwiesenweg 51\, Bad Wildbad
-LOCATION:Bistro U-Boot\, Langwiesenweg 51\, Bad Wildbad
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Heimspiel gegen DC Lachs 14
+DESCRIPTION:Begegnung: DC Texas Team - DC Lachs 14\nHeimspiel\nLiga: Bezirk
+ sliga 2026-2027\nSpieltag: 18. Spieltag\nTermin: 12.05.2027 18:00 UTC\nAus
+ tragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
+SEQUENCE:1
+LAST-MODIFIED:20261218T172723Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8fd395540d059a75096dc220eb95c0995911f5e03dba1d7fa5c1b3a9e23434db@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20261211T191500Z
-DTEND:20261211T221500Z
-SUMMARY:Heimspiel gegen DC Lachs 14
-DESCRIPTION:Begegnung: DC Texas Team - DC Lachs 14\nHeimspiel\nLiga: Bezirk
- sliga 2026-2027\nSpieltag: 9. Spieltag\nTermin: 11.12.2026 19:15 UTC\nAust
- ragungsort: Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-LOCATION:Blumenheckstüble\, Hohenstaufenstr. 42\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+DTSTAMP:20261218T172723Z
+DTSTART:20261210T191500Z
+DTEND:20261210T221500Z
+SUMMARY:Auswärtsspiel bei DC Lachs 14
+DESCRIPTION:Begegnung: DC Lachs 14 - DC Texas Team\nAuswärtsspiel\nLiga: B
+ ezirksliga 2026-2027\nSpieltag: 9. Spieltag\nTermin: 10.12.2026 19:15 UTC\
+ nAustragungsort: Bistro U-Boot\, Langwiesenweg 51\, Bad Wildbad
+LOCATION:Bistro U-Boot\, Langwiesenweg 51\, Bad Wildbad
+SEQUENCE:1
+LAST-MODIFIED:20261218T172723Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
