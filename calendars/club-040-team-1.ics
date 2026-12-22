@@ -193,16 +193,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:74f5d57f3f2aff79a24eac91fe9442dd89f5bda1b7cea8ec3f954248c0d4cc81@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
+DTSTAMP:20261222T134646Z
 DTSTART:20270412T180000Z
 DTEND:20270412T210000Z
-SUMMARY:Heimspiel gegen DC Reloaded
-DESCRIPTION:Begegnung: the Metal Darts - DC Reloaded\nHeimspiel\nLiga: Bezi
- rksliga 2026-2027\nSpieltag: 16. Spieltag\nTermin: 12.04.2027 18:00 UTC\nA
- ustragungsort: Eurobar Eventhaus\, Pflügerstraße 37\, Pforzheim
-LOCATION:Eurobar Eventhaus\, Pflügerstraße 37\, Pforzheim
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SUMMARY:Auswärtsspiel bei DC Reloaded
+DESCRIPTION:Begegnung: DC Reloaded - the Metal Darts\nAuswärtsspiel\nLiga:
+  Bezirksliga 2026-2027\nSpieltag: 16. Spieltag\nTermin: 12.04.2027 18:00 U
+ TC\nAustragungsort: Reiterstüble Eppingen\, Talstraße 25\, Eppingen
+LOCATION:Reiterstüble Eppingen\, Talstraße 25\, Eppingen
+SEQUENCE:1
+LAST-MODIFIED:20261222T134646Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -239,16 +239,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:937988cbb4d8e784ba9f9ad4b432754ce80884e62fd6e3b133928aad53dc1bb8@calend
  ar.bwedl.invalid
-DTSTAMP:20261218T172723Z
+DTSTAMP:20261222T134646Z
 DTSTART:20261221T190000Z
 DTEND:20261221T220000Z
-SUMMARY:Auswärtsspiel bei DC Reloaded
-DESCRIPTION:Begegnung: DC Reloaded - the Metal Darts\nAuswärtsspiel\nLiga:
-  Bezirksliga 2026-2027\nSpieltag: 7. Spieltag\nTermin: 21.12.2026 19:00 UT
- C\nAustragungsort: Reiterstüble Eppingen\, Talstraße 25\, Eppingen
-LOCATION:Reiterstüble Eppingen\, Talstraße 25\, Eppingen
-SEQUENCE:2
-LAST-MODIFIED:20261218T172723Z
+SUMMARY:Heimspiel gegen DC Reloaded
+DESCRIPTION:Begegnung: the Metal Darts - DC Reloaded\nHeimspiel\nLiga: Bezi
+ rksliga 2026-2027\nSpieltag: 7. Spieltag\nTermin: 21.12.2026 19:00 UTC\nAu
+ stragungsort: Eurobar Eventhaus\, Pflügerstraße 37\, Pforzheim
+LOCATION:Eurobar Eventhaus\, Pflügerstraße 37\, Pforzheim
+SEQUENCE:3
+LAST-MODIFIED:20261222T134646Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
