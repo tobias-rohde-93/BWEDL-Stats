@@ -89,17 +89,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:575d3f54888d67dd6b92cb24a9a2eff0c95393df083b96292acaf0029fa87f99@calend
  ar.bwedl.invalid
-DTSTAMP:20260819T010538Z
-DTSTART:20270129T190000Z
-DTEND:20270129T220000Z
+DTSTAMP:20261225T130704Z
+DTSTART:20270128T190000Z
+DTEND:20270128T220000Z
 SUMMARY:Heimspiel gegen the flying Rocks
 DESCRIPTION:Begegnung: DC 180 Stein e.V. - the flying Rocks\nHeimspiel\nLig
- a: B-Klasse Gruppe 1 2026-2027\nSpieltag: 11. Spieltag\nTermin: 29.01.2027
+ a: B-Klasse Gruppe 1 2026-2027\nSpieltag: 11. Spieltag\nTermin: 28.01.2027
   19:00 UTC\nAustragungsort: Bistro Colours\, Königsbacherstr. 6\, Königs
  bach - Stein
 LOCATION:Bistro Colours\, Königsbacherstr. 6\, Königsbach - Stein
-SEQUENCE:0
-LAST-MODIFIED:20260819T010538Z
+SEQUENCE:1
+LAST-MODIFIED:20261225T130704Z
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
